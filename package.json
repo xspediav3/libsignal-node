@@ -2,7 +2,7 @@
   "name": "xspedia3/libsignal-node",
   "version": "2.2.7",
   "description": "Open Whisper Systems' libsignal for Node.js",
-  "repository": "xspedia3/libsignal-node",
+  "repository": "xspediav3/libsignal-node",
   "main": "index.js",
   "keywords": [
     "signal",
