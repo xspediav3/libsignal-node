@@ -18,7 +18,6 @@
     "protobufjs": "6.8.8"
   },
   "files": [
-    "install.js",
     "index.js",
     "src/*"
   ],
